@@ -1,0 +1,9 @@
+{
+  "name": "TOEIC 550+ — Ôn thi mỗi ngày",
+  "short_name": "TOEIC 550+",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ee",
+  "theme_color": "#0f5c4d",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
