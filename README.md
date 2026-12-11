@@ -9,6 +9,9 @@ Web tĩnh (HTML/CSS/JS thuần), không cần build. Học theo **một lộ tr�
 - Kiểm tra đầu vào + thi thử định kỳ, sổ lỗi sai tự động
 - Sao lưu/khôi phục tiến độ bằng mã (Thêm → Cài đặt)
 
+## Part 5 cấp tốc — `/part5`
+Trang riêng `part5.html`: lộ trình 2 ngày, lý thuyết gọn, luyện theo 12 chủ đề, thi thử 30 câu / 11 phút, sổ câu sai. Dùng câu hỏi trong `data/reading*.js` + `data/part5-extra.js`.
+
 ## Sửa nội dung
 - Từ vựng: `data/vocab.js`, `data/vocab2.js`
 - Part 5–7: `data/reading.js`, `data/reading2.js`

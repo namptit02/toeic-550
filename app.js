@@ -550,6 +550,7 @@ VIEWS.practice = app => {
     ['free', '✍️', 'Nghe chép', DICT.length + ' câu', store.get('dictDone', 0) + ' câu đã làm', { type: 'dict' }],
   ]);
   const weak = [['p5', 'Part 5'], ['p2', 'Part 2'], ['p34', 'Part 3–4'], ['p6', 'Part 6'], ['p7', 'Part 7']].map(([k, n]) => [k, n, pctNum(k)]).filter(x => x[2] != null).sort((a, b) => a[2] - b[2]);
+  app.insertBefore(h(`<a class="card accent-card" href="/part5" style="display:block;text-decoration:none;color:inherit"><b>⚡ Part 5 cấp tốc (2 ngày)</b><p class="sub" style="margin:4px 0 0">Lộ trình riêng, lý thuyết gọn, luyện theo chủ đề, thi thử 30 câu / 11 phút.</p></a>`), $('.hub', app));
   if (weak.length) app.insertBefore(h(`<div class="card accent-card"><b>Phần yếu nhất của bạn: ${weak[0][1]} (${weak[0][2]}%)</b><p class="sub" style="margin:4px 0 0">Nếu luyện thêm, ưu tiên phần này.</p></div>`), $('.hub', app));
 };
 VIEWS.free = app => {

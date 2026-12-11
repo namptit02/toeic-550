@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Part 5 cấp tốc — TOEIC 550+</title>
+<meta name="theme-color" content="#0f5c4d">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f3ee; --card:#fffdf9; --ink:#1f2328; --muted:#6b6f76; --line:#e6e0d6;
+  --brand:#0f5c4d; --brand-2:#e6f1ec; --on-brand:#fff; --accent:#e2733a; --accent-2:#fcefe6;
+  --ok:#1f8a4c; --ok-bg:#e6f5ec; --bad:#c23b3b; --bad-bg:#fbeaea; --r:16px;
+  --nav-h:62px; --safe-b:env(safe-area-inset-bottom,0px); --safe-t:env(safe-area-inset-top,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root{ --bg:#121518; --card:#1b1f23; --ink:#ecebe8; --muted:#9aa0a6; --line:#2b3137;
+    --brand:#5fc4a8; --brand-2:#1b2d28; --on-brand:#0f1512; --accent:#f0915e; --accent-2:#36261b;
+    --ok:#57c785; --ok-bg:#15281e; --bad:#ef7a7a; --bad-bg:#2d1919; }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,-apple-system,sans-serif;line-height:1.5;font-size:16px}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+a{color:var(--brand)}
+.wrap{max-width:720px;margin:0 auto;padding:calc(10px + var(--safe-t)) 16px calc(var(--nav-h) + var(--safe-b) + 24px)}
+header.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:10px;min-height:40px}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.02em;text-decoration:none;color:var(--ink)}
+.logo span{color:var(--accent)}
+.chip-top{font-size:13px;font-weight:600;color:var(--muted);background:var(--card);border:1px solid var(--line);padding:5px 12px;border-radius:999px;text-decoration:none}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);z-index:20;padding-bottom:var(--safe-b)}
+nav.tabs .in{display:flex;max-width:720px;margin:0 auto;height:var(--nav-h)}
+nav.tabs button{flex:1;min-width:0;background:none;border:0;font-size:11px;color:var(--muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:0 2px}
+nav.tabs button .ic{font-size:21px;line-height:1}
+nav.tabs button.on{color:var(--brand);font-weight:700}
+body.focus nav.tabs{display:none}
+body.focus .wrap{padding-bottom:calc(var(--safe-b) + 110px)}
+h2{font-size:22px;margin:0 0 4px;letter-spacing:-.02em;line-height:1.25}
+h3{font-size:16px;margin:0 0 8px;line-height:1.35}
+.sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.muted{color:var(--muted)} .small{font-size:12.5px}
+.center{text-align:center}
+.back{background:none;border:0;color:var(--muted);font-size:15px;padding:6px 0;margin:0 0 4px;min-height:36px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:12px}
+.hero{background:var(--brand);color:var(--on-brand);border:0}
+.hero .sub{color:inherit;opacity:.85}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.between{justify-content:space-between}
+.grow{flex:1}
+.btn{border:1px solid var(--line);background:var(--card);padding:11px 16px;border-radius:12px;font-weight:600;font-size:15px;min-height:46px;line-height:1.2}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.btn.acc{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.sm{padding:7px 12px;font-size:13.5px;min-height:38px}
+.btn:disabled{opacity:.45;cursor:default}
+.big-btn{width:100%;padding:15px 18px;font-size:16px;border-radius:14px;min-height:54px}
+.hero .btn{background:var(--on-brand);color:var(--brand);border:0}
+.cta{display:flex;flex-direction:column;gap:8px;margin:14px 0}
+body.focus .cta{position:fixed;left:0;right:0;bottom:0;z-index:15;margin:0;padding:10px 16px calc(10px + var(--safe-b));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-top:1px solid var(--line)}
+body.focus .cta > *{max-width:688px;margin:0 auto;width:100%}
+.pill{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--brand-2);color:var(--brand)}
+.pill.acc{background:var(--accent-2);color:var(--accent)}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;background:var(--brand);border-radius:99px}
+.hero .bar{background:rgba(255,255,255,.25)} .hero .bar i{background:var(--on-brand)}
+
+/* plan */
+.day h3{display:flex;justify-content:space-between;align-items:center}
+.task{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.task:last-child{border:0;padding-bottom:0}
+.tick{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line);background:none;display:grid;place-items:center;font-size:14px;font-weight:800;color:transparent;padding:0}
+.task.done .tick{background:var(--ok);border-color:var(--ok);color:#fff}
+.task.done .tt{text-decoration:line-through;color:var(--muted)}
+.tt{font-weight:600;font-size:15px}
+.task p{margin:2px 0 8px;color:var(--muted);font-size:13.5px}
+.task .row{gap:6px}
+
+/* topics */
+.topics{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.topic{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;min-height:84px}
+.topic b{display:block;font-size:15px}
+.topic small{color:var(--muted);font-size:12.5px}
+@media (min-width:600px){.topics{grid-template-columns:repeat(3,1fr)}}
+
+/* question */
+.q{font-size:17px;line-height:1.55;margin:10px 0 14px}
+.blank{display:inline-block;min-width:64px;border-bottom:2px solid var(--accent);margin:0 2px}
+.opts{display:flex;flex-direction:column;gap:8px}
+.opt{display:flex;gap:10px;align-items:center;text-align:left;width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-size:16px;min-height:50px}
+.opt .k{flex:none;width:26px;height:26px;border-radius:8px;background:var(--bg);display:grid;place-items:center;font-weight:700;font-size:13px}
+.opt.sel{border-color:var(--brand);background:var(--brand-2)}
+.opt.ok{border-color:var(--ok);background:var(--ok-bg)}
+.opt.bad{border-color:var(--bad);background:var(--bad-bg)}
+.opt:disabled{cursor:default;color:var(--ink)}
+.ex{margin-top:12px;background:var(--accent-2);border-radius:12px;padding:11px 13px;font-size:14.5px}
+.ex.okx{background:var(--ok-bg)} .ex.badx{background:var(--bad-bg)}
+.tq{border-bottom:1px solid var(--line);padding:14px 0}
+.tq:last-child{border:0}
+.tq .q{font-size:16px;margin:4px 0 10px}
+.tq .opt{min-height:44px;padding:9px 12px;font-size:15px}
+.timer{position:sticky;top:calc(6px + var(--safe-t));z-index:5;background:var(--ink);color:var(--bg);border-radius:12px;padding:10px 14px;font-weight:700;display:flex;justify-content:space-between;margin-bottom:12px}
+.timer.late{background:var(--bad);color:#fff}
+.score-big{font-size:52px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.done-ic{width:84px;height:84px;border-radius:50%;background:var(--ok-bg);color:var(--ok);font-size:42px;font-weight:800;display:grid;place-items:center;margin:0 auto 14px}
+
+/* theory */
+details.gram{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+details.gram summary{padding:14px 16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:56px;font-weight:700}
+details.gram summary::-webkit-details-marker{display:none}
+details.gram summary small{display:block;color:var(--muted);font-weight:400;font-size:13px}
+details.gram summary:after{content:"＋";color:var(--muted)}
+details.gram[open] summary:after{content:"－"}
+details.gram .body{padding:0 16px 14px;font-size:14.5px;overflow-x:auto}
+.body table{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0;min-width:420px}
+.body th,.body td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+.body th{background:var(--bg)}
+.body ul{padding-left:20px;margin:6px 0}
+.hint{background:var(--accent-2);border-radius:10px;padding:9px 11px;margin:8px 0}
+.hist{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.hist:last-child{border:0}
+.empty{color:var(--muted);text-align:center;padding:20px 8px;font-size:14px}
+.toast{position:fixed;left:50%;bottom:calc(var(--nav-h) + var(--safe-b) + 16px);transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:30;max-width:90vw;text-align:center}
+.toast.on{opacity:1}
+body.focus .toast{bottom:calc(var(--safe-b) + 96px)}
+@media (max-width:360px){.wrap{padding-left:12px;padding-right:12px}.card{padding:14px}.opt{font-size:15px}nav.tabs button{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="logo" href="/">TOEIC<span>550+</span> · Part 5</a>
+    <a class="chip-top" href="/">← Lộ trình chính</a>
+  </header>
+  <main id="app"></main>
+</div>
+<nav class="tabs"><div class="in">
+  <button data-v="plan"><span class="ic">🗺️</span>Lộ trình</button>
+  <button data-v="theory"><span class="ic">📘</span>Lý thuyết</button>
+  <button data-v="drill"><span class="ic">✏️</span>Luyện</button>
+  <button data-v="test"><span class="ic">⏱️</span>Thi thử</button>
+  <button data-v="wrong"><span class="ic">❌</span>Câu sai</button>
+</div></nav>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="data/reading.js"></script>
+<script src="data/reading2.js"></script>
+<script src="data/part5-extra.js"></script>
+<script>
+(function(){
+'use strict';
+// ---------- dữ liệu ----------
+const Q = [].concat(window.P5 || [], window.P5X || []);
+const TOPICS = ['Từ loại','Thì','Bị động','Hoà hợp','Đại từ','Từ nối','Giới từ','MĐQH','So sánh','V-ing/To V','Cấu trúc','Từ vựng'];
+const byTopic = t => Q.map((q,i)=>i).filter(i => Q[i][0] === t);
+
+// ---------- lưu tiến độ ----------
+const KEY = 'toeic-p5-v1';
+let S = { done:{}, stats:{}, wrong:{}, tests:[] };
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e){}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} };
+
+// ---------- lộ trình 2 ngày ----------
+const PLAN = [
+  { day:'Ngày 1', title:'Từ loại + ngữ pháp động từ', tasks:[
+    { id:'d1a', t:'Từ loại', d:'Đọc lý thuyết Từ loại (vị trí N/Adj/Adv, đuôi từ) rồi làm 15 câu.', theory:'tuloai', topics:['Từ loại'], n:15 },
+    { id:'d1b', t:'6 thì quan trọng', d:'Học bảng 6 thì + dấu hiệu nhận biết, làm 15 câu.', theory:'thi', topics:['Thì'], n:15 },
+    { id:'d1c', t:'Bị động + Hoà hợp chủ–vị', d:'Câu có "by", chủ ngữ là vật → bị động. Each/The number of → số ít.', theory:'bidong', topics:['Bị động','Hoà hợp'], n:12 },
+    { id:'d1d', t:'Đại từ', d:'Chủ ngữ / tân ngữ / sở hữu / phản thân.', theory:'daitu', topics:['Đại từ'], n:10 },
+    { id:'d1e', t:'Mini test 30 câu', d:'Làm 30 câu trộn ngẫu nhiên trong 11 phút, xem lại câu sai.', test:true }
+  ]},
+  { day:'Ngày 2', title:'Từ nối, MĐQH, từ vựng', tasks:[
+    { id:'d2a', t:'Liên từ vs Giới từ', d:'Sau là mệnh đề → liên từ; sau là danh từ → giới từ. Làm 15 câu.', theory:'tunoi', topics:['Từ nối','Giới từ'], n:15 },
+    { id:'d2b', t:'Mệnh đề quan hệ', d:'who / whom / whose / which / that.', theory:'mdqh', topics:['MĐQH'], n:10 },
+    { id:'d2c', t:'So sánh, V-ing/To V, cấu trúc', d:'than → hơn; the + most → nhất; decide to V, avoid V-ing…', theory:'sosanh', topics:['So sánh','V-ing/To V','Cấu trúc'], n:15 },
+    { id:'d2d', t:'Từ vựng / collocation', d:'comply with, eligible for, hold a meeting…', theory:'tuvung', topics:['Từ vựng'], n:15 },
+    { id:'d2e', t:'Thi thử 30 câu – 11 phút', d:'Chấm điểm, đọc giải thích từng câu sai.', test:true }
+  ]}
+];
+
+// ---------- lý thuyết ----------
+const THEORY = [
+ ['tuloai','Từ loại','~30% số câu Part 5, làm trong 5 giây',`
+  <p><b>Bước 1:</b> nhìn 4 đáp án — nếu cùng gốc khác đuôi (effici-ent/-ently/-ency) → câu từ loại, <b>không cần dịch</b>.</p>
+  <table><tr><th>Vị trí chỗ trống</th><th>Cần</th><th>Ví dụ</th></tr>
+  <tr><td>Sau a/an/the, tính từ, sở hữu (my, their), trước of</td><td><b>Danh từ</b></td><td>the <u>installation</u> of</td></tr>
+  <tr><td>Trước danh từ; sau be/become/seem</td><td><b>Tính từ</b></td><td>a <u>creative</u> strategy; is <u>helpful</u></td></tr>
+  <tr><td>Bổ nghĩa động từ / tính từ / cả câu; giữa be và V3</td><td><b>Trạng từ</b></td><td>spoke <u>confidently</u>; is <u>clearly</u> labeled</td></tr>
+  <tr><td>Sau chủ ngữ, chưa có động từ chính</td><td><b>Động từ</b></td><td>The manager <u>approved</u>…</td></tr></table>
+  <div class="hint"><b>Đuôi nhận diện:</b> N: -tion, -ment, -ness, -ity, -ance, -er/-or/-ee · Adj: -ive, -ful, -less, -able, -al, -ous, -ent · Adv: -ly</div>`],
+ ['thi','6 thì cần học','Dấu hiệu là chìa khoá',`
+  <table><tr><th>Thì</th><th>Công thức</th><th>Dấu hiệu</th></tr>
+  <tr><td>Hiện tại đơn</td><td>V / V-s</td><td>every, usually, always, often</td></tr>
+  <tr><td>Quá khứ đơn</td><td>V-ed / V2</td><td>yesterday, last…, … ago, in 2020</td></tr>
+  <tr><td>Tương lai đơn</td><td>will + V</td><td>tomorrow, next…, soon</td></tr>
+  <tr><td>Hiện tại hoàn thành</td><td>have/has + V3</td><td>since, for, already, recently, so far, over the past…</td></tr>
+  <tr><td>Quá khứ hoàn thành</td><td>had + V3</td><td>by the time + quá khứ, before + quá khứ</td></tr>
+  <tr><td>Tương lai hoàn thành</td><td>will have + V3</td><td>by + mốc tương lai (by next Friday)</td></tr></table>
+  <div class="hint"><b>Bẫy hay gặp:</b> sau <i>if, when, as soon as, before, until</i> dùng <b>hiện tại đơn</b> cho tương lai (not "will").<br>Tiếp diễn: chỉ cần nhận ra <i>now, right now, currently, when + quá khứ đơn</i> → be + V-ing.</div>`],
+ ['bidong','Bị động & Hoà hợp chủ–vị','Chủ ngữ là vật → nghĩ ngay tới bị động',`
+  <p><b>Bị động = be + V3.</b> Dấu hiệu: có <i>by…</i>, chủ ngữ không tự làm được hành động, sau chỗ trống không có tân ngữ.</p>
+  <ul><li>is/are + V3 · was/were + V3 · will be + V3</li><li>has been + V3 · is being + V3 · should/must/can be + V3</li></ul>
+  <table><tr><th>Số ít</th><th>Số nhiều</th></tr>
+  <tr><td>Each/Every…, Everyone, The number of, N không đếm được (information, equipment), The list of N</td><td>A number of, Both A and B, A and B</td></tr></table>
+  <div class="hint">Either A or B / Neither A nor B → chia theo <b>B</b>.</div>`],
+ ['daitu','Đại từ','Nhìn từ đứng sau chỗ trống',`
+  <table><tr><th>Chủ ngữ</th><th>Tân ngữ</th><th>TT sở hữu (+N)</th><th>ĐT sở hữu</th><th>Phản thân</th></tr>
+  <tr><td>I</td><td>me</td><td>my</td><td>mine</td><td>myself</td></tr>
+  <tr><td>he / she</td><td>him / her</td><td>his / her</td><td>his / hers</td><td>himself / herself</td></tr>
+  <tr><td>it</td><td>it</td><td>its</td><td>—</td><td>itself</td></tr>
+  <tr><td>we / they</td><td>us / them</td><td>our / their</td><td>ours / theirs</td><td>ourselves / themselves</td></tr></table>
+  <ul><li>Trước danh từ → <b>tính từ sở hữu</b> (their names).</li><li>Sau động từ/giới từ → <b>tân ngữ</b>.</li><li>Cuối câu "tự mình", <i>by oneself</i> → <b>phản thân</b>.</li><li><b>Those who</b> = những người mà.</li></ul>`],
+ ['tunoi','Liên từ vs Giới từ','Câu "Từ nối" và "Giới từ"',`
+  <table><tr><th>Nghĩa</th><th>+ Mệnh đề (S + V)</th><th>+ Danh từ / V-ing</th></tr>
+  <tr><td>Mặc dù</td><td>although, even though</td><td>despite, in spite of</td></tr>
+  <tr><td>Vì</td><td>because, since, as</td><td>because of, due to, owing to</td></tr>
+  <tr><td>Trong khi</td><td>while, when</td><td>during</td></tr>
+  <tr><td>Nếu / nếu không</td><td>if, unless, provided that</td><td>—</td></tr></table>
+  <ul><li>Cặp: <b>either…or, neither…nor, both…and, not only…but also</b>.</li><li><b>however, therefore</b> đứng sau dấu ; hoặc đầu câu + dấu phẩy.</li><li>Giới từ hay gặp: by (hạn chót), until (kéo dài), from…to, upon request, in accordance with.</li></ul>`],
+ ['mdqh','Mệnh đề quan hệ','who / whom / whose / which / that',`
+  <ul><li><b>who</b>: người, + động từ (employees <u>who</u> wish…)</li><li><b>whom</b>: người, + S + V (the consultant <u>whom</u> we contacted)</li><li><b>whose</b> + danh từ: sở hữu (the candidate <u>whose</u> résumé…)</li><li><b>which</b>: vật; dùng được sau dấu phẩy và sau giới từ (in which)</li><li><b>that</b>: người/vật, <b>không</b> sau dấu phẩy, <b>không</b> sau giới từ</li></ul>`],
+ ['sosanh','So sánh, V-ing/To V, cấu trúc','Dấu hiệu: than, the, as…as',`
+  <ul><li>Có <b>than</b> → so sánh hơn (higher / more + adj). Nhấn mạnh: <b>much, far</b> + hơn.</li><li><b>the + -est / the most</b> → nhất (of the three, so far, ever).</li><li><b>as + adj nguyên mẫu + as</b>.</li><li><b>The + hơn…, the + hơn…</b> (càng… càng…).</li></ul>
+  <table><tr><th>+ to V</th><th>+ V-ing</th></tr><tr><td>decide, plan, want, agree, hope, expect, be required to</td><td>avoid, suggest, consider, finish, recommend, look forward to, be used to</td></tr></table>
+  <ul><li><b>so + adj + that</b> · <b>such + (a) adj + N + that</b></li><li><b>have + vật + V3</b> (nhờ làm)</li></ul>`],
+ ['tuvung','Từ vựng / collocation','Học theo cụm, không học từ lẻ',`
+  <table><tr><th>Cụm</th><th>Nghĩa</th></tr>
+  <tr><td>comply with</td><td>tuân thủ</td></tr><tr><td>be eligible for</td><td>đủ điều kiện</td></tr>
+  <tr><td>be responsible for</td><td>chịu trách nhiệm</td></tr><tr><td>hold a meeting</td><td>tổ chức họp</td></tr>
+  <tr><td>take effect</td><td>có hiệu lực</td></tr><tr><td>refrain from V-ing</td><td>hạn chế, không làm</td></tr>
+  <tr><td>submit a report</td><td>nộp báo cáo</td></tr><tr><td>relevant experience</td><td>kinh nghiệm liên quan</td></tr>
+  <tr><td>high demand</td><td>nhu cầu cao</td></tr><tr><td>available</td><td>sẵn có / rảnh</td></tr></table>
+  <div class="hint">Từ vựng mới: ghi lại từ những câu bạn làm sai trong tab <b>Câu sai</b>.</div>`],
+ ['meo','Mẹo làm bài','10–11 phút cho 30 câu',`
+  <ol><li>Đọc <b>4 đáp án trước</b>, đoán dạng câu.</li><li>Từ loại: chỉ nhìn 2 từ trước và sau chỗ trống.</li><li>Ngữ pháp: tìm dấu hiệu (thời gian, by, than, dấu phẩy…).</li><li>Từ vựng: đọc cả câu, tìm collocation.</li><li>Câu quá <b>30 giây</b> → chọn đáp án hợp lý nhất và đi tiếp.</li></ol>`]
+];
+
+// ---------- tiện ích ----------
+const $ = s => document.querySelector(s);
+const app = $('#app');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const qHtml = s => esc(s).replace('___','<span class="blank">&nbsp;</span>');
+const shuffle = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; };
+const pct = t => { const s = S.stats[t]; return s && s.n ? Math.round(s.c*100/s.n) : null; };
+const toast = m => { const t=$('#toast'); t.textContent=m; t.classList.add('on'); clearTimeout(toast.h); toast.h=setTimeout(()=>t.classList.remove('on'),1800); };
+const record = (i, ok) => {
+  const t = Q[i][0]; S.stats[t] = S.stats[t] || {n:0,c:0}; S.stats[t].n++; if (ok) S.stats[t].c++;
+  if (ok) delete S.wrong[i]; else S.wrong[i] = 1;
+  save();
+};
+let timerH = null;
+const stopTimer = () => { if (timerH) { clearInterval(timerH); timerH = null; } };
+
+// ---------- điều hướng ----------
+let view = 'plan';
+function go(v){
+  stopTimer(); document.body.classList.remove('focus');
+  view = v;
+  document.querySelectorAll('nav.tabs button').forEach(b => b.classList.toggle('on', b.dataset.v === v));
+  ({plan:renderPlan, theory:renderTheory, drill:renderDrillHome, test:renderTestHome, wrong:renderWrong})[v]();
+  window.scrollTo(0,0);
+}
+document.querySelectorAll('nav.tabs button').forEach(b => b.onclick = () => go(b.dataset.v));
+
+// ---------- LỘ TRÌNH ----------
+function renderPlan(){
+  const all = PLAN.flatMap(d=>d.tasks), n = all.filter(t=>S.done[t.id]).length;
+  const next = all.find(t=>!S.done[t.id]);
+  const lastTest = S.tests[S.tests.length-1];
+  let h = `<div class="card hero"><h2>Part 5 trong 2 ngày</h2><p class="sub">Ngày 1–2 học nhanh lý thuyết + luyện theo chủ đề. Từ ngày 3: mỗi ngày 1 đề 30 câu và làm lại câu sai.</p>
+    <div class="row between small"><span>${n}/${all.length} bài</span><span>${Q.length} câu trong ngân hàng</span></div><div class="bar"><i style="width:${n*100/all.length}%"></i></div>
+    <div class="cta" style="margin-bottom:0">${next ? `<button class="btn big-btn" id="goNext">Học tiếp: ${esc(next.t)}</button>` : `<button class="btn big-btn" id="goTest">Thi thử hôm nay</button>`}</div></div>`;
+  PLAN.forEach(d => {
+    h += `<div class="card day"><h3><span>${d.day} · ${d.title}</span><span class="pill">${d.tasks.filter(t=>S.done[t.id]).length}/${d.tasks.length}</span></h3>`;
+    d.tasks.forEach(t => {
+      h += `<div class="task ${S.done[t.id]?'done':''}"><button class="tick" data-tick="${t.id}" aria-label="Đánh dấu xong">✓</button><div class="grow">
+        <div class="tt">${esc(t.t)}</div><p>${esc(t.d)}</p><div class="row">
+        ${t.theory ? `<button class="btn sm" data-th="${t.theory}">📘 Lý thuyết</button>` : ''}
+        ${t.test ? `<button class="btn sm pri" data-test="${t.id}">⏱️ Làm 30 câu</button>` : `<button class="btn sm pri" data-dr="${t.id}">✏️ Luyện ${t.n} câu</button>`}
+        </div></div></div>`;
+    });
+    h += `</div>`;
+  });
+  h += `<div class="card"><h3>Từ ngày 3 trở đi</h3><ul class="small" style="padding-left:18px;margin:0">
+    <li>Mỗi ngày: 1 đề 30 câu (tab ⏱️), mục tiêu ≤ 11 phút, ≥ 24/30.</li>
+    <li>Sau đó làm lại hết tab ❌ Câu sai cho tới khi trống.</li>
+    <li>Chủ đề nào &lt; 70% → vào ✏️ Luyện riêng chủ đề đó.</li></ul>
+    ${lastTest ? `<p class="small muted" style="margin:10px 0 0">Lần thi gần nhất: <b>${lastTest.s}/${lastTest.n}</b> trong ${fmt(lastTest.t)}</p>` : ''}</div>`;
+  app.innerHTML = h;
+  const allT = Object.fromEntries(all.map(t=>[t.id,t]));
+  app.querySelectorAll('[data-tick]').forEach(b => b.onclick = () => { const id=b.dataset.tick; if (S.done[id]) delete S.done[id]; else S.done[id]=1; save(); renderPlan(); });
+  app.querySelectorAll('[data-th]').forEach(b => b.onclick = () => openTheory(b.dataset.th));
+  app.querySelectorAll('[data-dr]').forEach(b => b.onclick = () => { const t=allT[b.dataset.dr]; startDrill(t.topics, t.n, t.id); });
+  app.querySelectorAll('[data-test]').forEach(b => b.onclick = () => startTest(b.dataset.test));
+  const gn = $('#goNext'); if (gn) gn.onclick = () => next.test ? startTest(next.id) : startDrill(next.topics, next.n, next.id);
+  const gt = $('#goTest'); if (gt) gt.onclick = () => startTest();
+}
+
+// ---------- LÝ THUYẾT ----------
+function renderTheory(open){
+  app.innerHTML = `<h2>Lý thuyết Part 5</h2><p class="sub">Bấm từng mục để mở. Học xong mục nào thì luyện ngay mục đó.</p>` +
+    THEORY.map(([id,t,s,b]) => `<details class="gram" id="th-${id}" ${open===id?'open':''}><summary><span>${t}<small>${s}</small></span></summary><div class="body">${b}</div></details>`).join('');
+  if (open){ const el = $('#th-'+open); if (el) setTimeout(()=>el.scrollIntoView({block:'start'}),30); }
+}
+function openTheory(id){ view='theory'; document.querySelectorAll('nav.tabs button').forEach(b=>b.classList.toggle('on', b.dataset.v==='theory')); renderTheory(id); }
+
+// ---------- LUYỆN THEO CHỦ ĐỀ ----------
+function renderDrillHome(){
+  let h = `<h2>Luyện theo chủ đề</h2><p class="sub">Mỗi câu chấm ngay và có giải thích. % là tỉ lệ đúng của bạn.</p>
+    <div class="cta" style="margin-top:0"><button class="btn pri big-btn" id="mix">🎲 Trộn ngẫu nhiên 15 câu</button></div><div class="topics">`;
+  TOPICS.forEach(t => { const p = pct(t), n = byTopic(t).length; if (!n) return;
+    h += `<button class="topic" data-t="${esc(t)}"><b>${esc(t)}</b><small>${n} câu · ${p===null?'chưa làm':'đúng '+p+'%'}</small><div class="bar"><i style="width:${p||0}%;${p!==null&&p<70?'background:var(--accent)':''}"></i></div></button>`; });
+  app.innerHTML = h + `</div>`;
+  $('#mix').onclick = () => startDrill(null, 15);
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => startDrill([b.dataset.t], 10));
+}
+
+function startDrill(topics, n, taskId, fixed){
+  let pool = fixed || (topics ? topics.flatMap(byTopic) : Q.map((q,i)=>i));
+  // ưu tiên câu chưa làm sai/ chưa gặp: đơn giản là trộn ngẫu nhiên
+  const items = fixed ? shuffle(pool) : shuffle(pool).slice(0, n);
+  let k = 0, right = 0, answered = false, perm = [0,1,2,3];
+  const back = fixed ? 'wrong' : (taskId ? 'plan' : 'drill');
+  document.body.classList.add('focus');
+  function show(){
+    answered = false;
+    const i = items[k], [tp, s, opts] = Q[i];
+    perm = shuffle([0,1,2,3]);
+    app.innerHTML = `<button class="back" id="bk">← Thoát</button>
+      <div class="row between"><span class="pill">${esc(tp)}</span><span class="small muted">Câu ${k+1}/${items.length} · đúng ${right}</span></div>
+      <div class="bar"><i style="width:${k*100/items.length}%"></i></div>
+      <div class="q">${qHtml(s)}</div>
+      <div class="opts">${perm.map((j,x)=>`<button class="opt" data-j="${j}"><span class="k">${'ABCD'[x]}</span><span>${esc(opts[j])}</span></button>`).join('')}</div>
+      <div id="ex"></div><div class="cta"><button class="btn pri big-btn" id="nx" disabled>Câu tiếp →</button></div>`;
+    $('#bk').onclick = () => go(back);
+    app.querySelectorAll('.opt').forEach(b => b.onclick = () => pick(+b.dataset.j));
+    $('#nx').onclick = () => { k++; k < items.length ? show() : finish(); };
+  }
+  function pick(j){
+    if (answered) return; answered = true;
+    const i = items[k], ans = Q[i][3], ok = j === ans;
+    if (ok) right++;
+    record(i, ok);
+    app.querySelectorAll('.opt').forEach(b => { const x = +b.dataset.j; b.disabled = true; if (x===ans) b.classList.add('ok'); else if (x===j) b.classList.add('bad'); });
+    $('#ex').innerHTML = `<div class="ex ${ok?'okx':'badx'}"><b>${ok?'Đúng rồi!':'Chưa đúng — đáp án '+'ABCD'[perm.indexOf(ans)]+'.'}</b> ${Q[i][4]}</div>`;
+    const nx = $('#nx'); nx.disabled = false; if (k === items.length-1) nx.textContent = 'Xem kết quả';
+    nx.scrollIntoView({block:'nearest'});
+  }
+  function finish(){
+    document.body.classList.remove('focus');
+    if (taskId) { S.done[taskId] = 1; save(); }
+    const p = Math.round(right*100/items.length);
+    app.innerHTML = `<div class="card center" style="padding:28px 16px"><div class="done-ic">✓</div>
+      <div class="score-big">${right}/${items.length}</div><p class="sub" style="margin-top:6px">${p>=80?'Rất tốt, chuyển sang phần tiếp theo.':p>=60?'Ổn — đọc lại lý thuyết phần sai rồi làm thêm một lượt.':'Nên đọc lại lý thuyết rồi luyện lại chủ đề này.'}</p>
+      <div class="cta"><button class="btn pri big-btn" id="again">Làm lượt khác</button><button class="btn big-btn" id="home">${taskId?'Về lộ trình':'Xong'}</button></div></div>`;
+    $('#again').onclick = () => fixed ? startDrill(null, 0, null, Object.keys(S.wrong).map(Number)) : startDrill(topics, n, taskId);
+    $('#home').onclick = () => go(back);
+    if (fixed && !Object.keys(S.wrong).length) $('#again').style.display = 'none';
+  }
+  show();
+}
+
+// ---------- THI THỬ ----------
+const fmt = s => Math.floor(s/60) + ':' + String(s%60).padStart(2,'0');
+function renderTestHome(){
+  let h = `<h2>Thi thử Part 5</h2><p class="sub">30 câu ngẫu nhiên, 11 phút — giống tốc độ thi thật. Hết giờ tự nộp.</p>
+    <div class="cta" style="margin-top:0"><button class="btn acc big-btn" id="st">⏱️ Bắt đầu 30 câu</button></div>
+    <div class="card"><h3>Lịch sử</h3>`;
+  h += S.tests.length ? S.tests.slice(-10).reverse().map(t => `<div class="hist"><span>${new Date(t.d).toLocaleDateString('vi-VN')}</span><span><b>${t.s}/${t.n}</b> · ${fmt(t.t)}</span></div>`).join('') : `<div class="empty">Chưa có lần thi nào.</div>`;
+  app.innerHTML = h + `</div>`;
+  $('#st').onclick = () => startTest();
+}
+function startTest(taskId){
+  const items = shuffle(Q.map((q,i)=>i)).slice(0, 30), ans = {}, perms = items.map(() => shuffle([0,1,2,3]));
+  const LIMIT = 11*60, t0 = Date.now();
+  document.body.classList.add('focus');
+  app.innerHTML = `<div class="timer" id="tm"><span>⏱️ <span id="tl">11:00</span></span><span id="tc">0/30</span></div>` +
+    items.map((i,k) => `<div class="tq" data-k="${k}"><div class="small muted">${k+101}.</div><div class="q">${qHtml(Q[i][1])}</div><div class="opts">` +
+      perms[k].map((j,x)=>`<button class="opt" data-k="${k}" data-j="${j}"><span class="k">${'ABCD'[x]}</span><span>${esc(Q[i][2][j])}</span></button>`).join('') + `</div></div>`).join('') +
+    `<div class="cta"><button class="btn pri big-btn" id="sub">Nộp bài</button><button class="btn" id="qt">Thoát (không lưu)</button></div>`;
+  app.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    const k = +b.dataset.k; ans[k] = +b.dataset.j;
+    app.querySelectorAll(`.opt[data-k="${k}"]`).forEach(x => x.classList.toggle('sel', x === b));
+    $('#tc').textContent = Object.keys(ans).length + '/30';
+  });
+  const tick = () => { const left = LIMIT - Math.floor((Date.now()-t0)/1000);
+    $('#tl').textContent = left >= 0 ? fmt(left) : '0:00';
+    $('#tm').classList.toggle('late', left <= 60);
+    if (left <= 0) { toast('Hết giờ — tự động nộp bài'); submit(); } };
+  timerH = setInterval(tick, 500);
+  $('#qt').onclick = () => go('test');
+  $('#sub').onclick = () => { const miss = 30 - Object.keys(ans).length; if (miss && !$('#sub').dataset.c) { $('#sub').dataset.c = 1; $('#sub').textContent = `Còn ${miss} câu trống — bấm lần nữa để nộp`; return; } submit(); };
+  function submit(){
+    stopTimer(); document.body.classList.remove('focus');
+    const secs = Math.min(LIMIT, Math.round((Date.now()-t0)/1000));
+    let s = 0; const byT = {};
+    items.forEach((i,k) => { const ok = ans[k] === Q[i][3]; if (ok) s++; record(i, ok); const t=Q[i][0]; byT[t]=byT[t]||[0,0]; byT[t][1]++; if (ok) byT[t][0]++; });
+    S.tests.push({ d: Date.now(), s, n: 30, t: secs }); if (taskId) S.done[taskId] = 1; save();
+    const weak = Object.entries(byT).filter(([,v]) => v[0] < v[1]).sort((a,b)=>(a[1][0]/a[1][1])-(b[1][0]/b[1][1]));
+    let h = `<div class="card center" style="padding:24px 16px"><div class="score-big">${s}/30</div>
+      <p class="sub" style="margin-top:6px">Thời gian ${fmt(secs)} · ${s>=24?'Đạt mục tiêu 550+ cho Part 5 🎉':'Mục tiêu: ≥ 24/30'}</p>
+      ${weak.length ? `<p class="small" style="margin:0">Sai nhiều: ${weak.slice(0,4).map(([t,v])=>`<span class="pill acc">${esc(t)} ${v[0]}/${v[1]}</span>`).join(' ')}</p>` : ''}
+      <div class="cta"><button class="btn pri big-btn" id="rw">Làm lại câu sai</button><button class="btn big-btn" id="hm">${taskId?'Về lộ trình':'Xong'}</button></div></div>
+      <h3>Xem lại từng câu</h3><div class="card">`;
+    items.forEach((i,k) => { const [tp, q, opts, a, ex] = Q[i], u = ans[k], ok = u === a;
+      h += `<div class="tq"><div class="row between"><span class="small muted">${k+101}. ${esc(tp)}</span><span class="pill ${ok?'':'acc'}">${ok?'Đúng':u===undefined?'Bỏ trống':'Sai'}</span></div><div class="q">${qHtml(q)}</div>
+        <div class="opts">${perms[k].map((j,x)=>`<button class="opt ${j===a?'ok':j===u?'bad':''}" disabled><span class="k">${'ABCD'[x]}</span><span>${esc(opts[j])}</span></button>`).join('')}</div>
+        ${ok ? '' : `<div class="ex">${ex}</div>`}</div>`; });
+    app.innerHTML = h + `</div>`;
+    $('#rw').onclick = () => { const w = items.filter((i,k)=>ans[k]!==Q[i][3]); w.length ? startDrill(null,0,null,w) : toast('Không có câu sai 👏'); };
+    $('#hm').onclick = () => go(taskId ? 'plan' : 'test');
+    window.scrollTo(0,0);
+  }
+}
+
+// ---------- CÂU SAI ----------
+function renderWrong(){
+  const w = Object.keys(S.wrong).map(Number).filter(i => Q[i]);
+  let h = `<h2>Câu sai (${w.length})</h2><p class="sub">Câu làm sai tự vào đây; làm đúng lại thì tự xoá. Ghi từ mới từ các câu này.</p>`;
+  if (!w.length) { app.innerHTML = h + `<div class="card empty">Chưa có câu sai nào. Làm bài ở tab ✏️ hoặc ⏱️ nhé.</div>`; return; }
+  h += `<div class="cta" style="margin-top:0"><button class="btn pri big-btn" id="redo">Làm lại ${w.length} câu sai</button></div><div class="card">`;
+  w.forEach(i => { const [tp, q, opts, a, ex] = Q[i];
+    h += `<div class="tq"><span class="small muted">${esc(tp)}</span><div class="q">${esc(q).replace('___', `<b style="color:var(--ok)">${esc(opts[a])}</b>`)}</div><div class="ex">${ex}</div></div>`; });
+  app.innerHTML = h + `</div><button class="btn sm" id="clr">Xoá toàn bộ tiến độ</button>`;
+  $('#redo').onclick = () => startDrill(null, 0, null, w);
+  $('#clr').onclick = () => { const b=$('#clr'); if (!b.dataset.c){ b.dataset.c=1; b.textContent='Bấm lần nữa để xoá hết'; return; } S={done:{},stats:{},wrong:{},tests:[]}; save(); go('wrong'); toast('Đã xoá tiến độ'); };
+}
+
+go('plan');
+})();
+</script>
+</body>
+</html>
